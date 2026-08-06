@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MODERNOS E MINIMALISTAS - O Encontro das Tags</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <button id="togglePhotosensitiveBtn" class="btn-photosensitive" aria-label="Modo Fotosensível">
+    <i class="fa-solid fa-eye-slash"></i>
+    <span>Modo Fotosensível</span>
+  </button>
+
+  <div id="tsparticles"></div>
+
+  <section id="hero-screen" class="hero-screen">
+    <div class="hero-container">
+      <div class="hero-badge">⚡ EXPERIÊNCIA INTERATIVA</div>
+      
+      <h1 class="hero-title wavy-text">
+        <div class="line">
+          <span class="word">MODERNOS</span>
+          <span class="word">&</span>
+        </div>
+        <div class="line">
+          <span class="word highlight">MINIMALISTAS</span>
+        </div>
+      </h1>
+      
+      <p class="hero-subtitle">O Encontro das Tags: Navegue por um universo vibrante de flashcards criados pelos desenvolvedores da turma.</p>
+
+      <div class="hero-info-grid">
+        <div class="info-card">
+          <i class="fa-solid fa-code-commit"></i>
+          <div>
+            <h4>19 PROJETOS</h4>
+            <p>Flashcards Exclusivos</p>
+          </div>
+        </div>
+        <div class="info-card">
+          <i class="fa-solid fa-wand-magic-sparkles"></i>
+          <div>
+            <h4>HTML5 & CSS3</h4>
+            <p>Guia de Tags Pro</p>
+          </div>
+        </div>
+        <div class="info-card">
+          <i class="fa-solid fa-mobile-screen"></i>
+          <div>
+            <h4>RESPONSIVO</h4>
+            <p>Adaptado para Celular</p>
+          </div>
+        </div>
+      </div>
+
+      <button id="enterBtn" class="btn-start">
+        <span>ENTRAR NO UNIVERSO</span>
+        <i class="fa-solid fa-bolt"></i>
+      </button>
+    </div>
+  </section>
+
+  <div id="main-content" class="main-content hidden">
+    
+    <header class="top-nav">
+      <div class="brand">MODERNOS & MINIMALISTAS</div>
+      <button id="backToHomeBtn" class="btn-nav">
+        <i class="fa-solid fa-house"></i>
+        <span>Início</span>
+      </button>
+    </header>
+
+    <div class="gallery-wrapper">
+      <div class="gallery-title-box">
+        <h2><i class="fa-solid fa-fire"></i> O Encontro das Tags</h2>
+        <p>Deslize para os lados para explorar. Clique no card para abrir o projeto em tela cheia!</p>
+      </div>
+
+      <div class="carousel-box">
+        <button class="arrow-btn left" id="prevBtn" aria-label="Anterior"><i class="fa-solid fa-chevron-left"></i></button>
+
+        <main class="carousel-container" id="carousel">
+          
+          <div class="card" data-url="https://gabriellimascarvalho-png.github.io/FlashCardsTags/">
+            <div class="card-image">
+              <img src="https://images.unsplash.com/photo-1534188753412-3e26d0d618d6?w=500&q=80" alt="Leão">
+            </div>
+            <div class="card-info">
+              <h3>FlashCards Tags</h3>
+              <p>Gabriel Lima</p>
+              <span class="btn-view">Abrir Projeto <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+          </div>
+
+          <div class="card" data-url="https://camilanogas-a11y.github.io/flashcards/">
+            <div class="card-image">
+              <img src="https://images.unsplash.com/photo-1561731216-c3a4d99437d5?w=500&q=80" alt="Tigre">
+            </div>
+            <div class="card-info">
+              <h3>Flashcards HTML</h3>
+              <p>Camila Nogas</p>
+              <span class="btn-view">Abrir Projeto <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+          </div>
+
+          <div class="card" data-url="https://pizabel-glitch.github.io/Ceias-Card/">
+            <div class="card-image">
+              <img src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?w=500&q=80" alt="Leão">
+            </div>
+            <div class="card-info">
+              <h3>Ceias Card</h3>
+              <p>Pizabel</p>
+              <span class="btn-view">Abrir Projeto <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+          </div>
+
+          <div class="card" data-url="https://mariavitoriarodrigues27-web.github.io/Tags/">
+            <div class="card-image">
+              <img src="https://images.unsplash.com/photo-1474511320723-9a56873867b5?w=500&q=80" alt="Raposa">
+            </div>
+            <div class="card-info">
+              <h3>Tags HTML</h3>
+              <p>Maria Vitória</p>
+              <span class="btn-view">Abrir Projeto <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+          </div>
+
+          <div class="card" data-url="https://mariamudik.github.io/flashcards_vs.code/">
+            <div class="card-image">
+              <img src="https://images.unsplash.com/photo-1555169062-013468b47731?w=500&q=80" alt="Arara">
+            </div>
+            <div class="card-info">
+              <h3>Flashcards VS Code</h3>
+              <p>Maria Mudik</p>
+              <span class="btn-view">Abrir Projeto <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+          </div>
+
+          <div class="card" data-url="https://amandadlg.github.io/tags/">
+            <div class="card-image">
+              <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a?w=500&q=80" alt="Cachorro">
+            </div>
+            <div class="card-info">
+              <h3>Guia de Tags</h3>
+              <p>Amanda</p>
+              <span class="btn-view">Abrir Projeto <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+          </div>
+
+          <div class="card" data-url="https://santossandra03-boop.github.io/Flashcard-Trabalho/">
+            <div class="card-image">
+              <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=500&q=80" alt="Gato">
+            </div>
+            <div class="card-info">
+              <h3>Flashcard Trabalho</h3>
+              <p>Sandra Santos</p>
+              <span class="btn-view">Abrir Projeto <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+          </div>
+
+          <div class="card" data-url="https://larissacardosolage-hub.github.io/Flashcards-das-tags/">
+            <div class="card-image">
+              <img src="https://images.unsplash.com/photo-1535268647677-300dbf3d78d1?w=500&q=80" alt="Leopardo">
+            </div>
+            <div class="card-info">
+              <h3>Flashcards das Tags</h3>
+              <p>Larissa Cardoso Lage</p>
+              <span class="btn-view">Abrir Projeto <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+          </div>
+
+          <div class="card" data-url="https://kamillycogute-stack.github.io/Flash-cards-pedag-gicos/">
+            <div class="card-image">
+              <img src="https://images.unsplash.com/photo-1503066211613-c17ebc9daef0?w=500&q=80" alt="Coruja">
+            </div>
+            <div class="card-info">
+              <h3>Flashcards Pedagógicos</h3>
+              <p>Kamilly Cogute</p>
+              <span class="btn-view">Abrir Projeto <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+          </div>
+
+          <div class="card" data-url="https://manoelasantoscruz-dot.github.io/ProjetoPedagogico-estrurapagnasdeinternet-manoelaCEIAS/">
+            <div class="card-image">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Grosser_Panda.rc.jpg/600px-Grosser_Panda.rc.jpg" alt="Urso Panda" onerror="this.onerror=null;this.src='https://picsum.photos/id/1025/500/300';">
+            </div>
+            <div class="card-info">
+              <h3>Projeto Pedagógico</h3>
+              <p>Manoela Santos Cruz</p>
+              <span class="btn-view">Abrir Projeto <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+          </div>
+
+          <div class="card" data-url="https://murillopesniaki-afk.github.io/FlashCardTagsss/">
+            <div class="card-image">
+              <img src="https://images.unsplash.com/photo-1504006833117-8886a355efbf?w=500&q=80" alt="Lobo">
+            </div>
+            <div class="card-info">
+              <h3>FlashCard Tags</h3>
+              <p>Murillo Pesniaki</p>
+              <span class="btn-view">Abrir Projeto <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+          </div>
+
+          <div class="card" data-url="https://laurapaimsa-blip.github.io/flash-cards-tags/">
+            <div class="card-image">
+              <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=500&q=80" alt="Cachorro Beagle">
+            </div>
+            <div class="card-info">
+              <h3>Flash Cards Tags</h3>
+              <p>Laura Paim</p>
+              <span class="btn-view">Abrir Projeto <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+          </div>
+
+          <div class="card" data-url="https://rhyanmarcelino-tech.github.io/flashcardstag/">
+            <div class="card-image">
+              <img src="https://images.unsplash.com/photo-1526336024174-e58f5cdd8e13?w=500&q=80" alt="Borboleta">
+            </div>
+            <div class="card-info">
+              <h3>Flashcard Tag</h3>
+              <p>Rhyan Marcelino</p>
+              <span class="btn-view">Abrir Projeto <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+          </div>
+
+          <div class="card" data-url="https://davipaulik-star.github.io/flashcards/">
+            <div class="card-image">
+              <img src="https://images.unsplash.com/photo-1557050543-4d5f4e07ef46?w=500&q=80" alt="Elefante">
+            </div>
+            <div class="card-info">
+              <h3>Flashcards</h3>
+              <p>Davi Paulik</p>
+              <span class="btn-view">Abrir Projeto <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+          </div>
+
+          <div class="card" data-url="https://rbaqueta-maker.github.io/tags">
+            <div class="card-image">
+              <img src="https://images.unsplash.com/photo-1589656966895-2f33e7653819?w=500&q=80" alt="Urso Polar">
+            </div>
+            <div class="card-info">
+              <h3>Tags HTML</h3>
+              <p>R. Baqueta</p>
+              <span class="btn-view">Abrir Projeto <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+          </div>
+
+          <div class="card" data-url="https://erikeproenca-rgb.github.io/ensinovscode/">
+            <div class="card-image">
+              <img src="https://images.unsplash.com/photo-1547721064-da6cfb341d50?w=500&q=80" alt="Girafa">
+            </div>
+            <div class="card-info">
+              <h3>Ensino VS Code</h3>
+              <p>Erike Proença</p>
+              <span class="btn-view">Abrir Projeto <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+          </div>
+
+          <div class="card" data-url="https://joaoribeiromiranda-crypto.github.io/TAGS/">
+            <div class="card-image">
+              <img src="https://images.unsplash.com/photo-1425082661705-1834bfd09dca?w=500&q=80" alt="Hamster">
+            </div>
+            <div class="card-info">
+              <h3>TAGS</h3>
+              <p>João Ribeiro Miranda</p>
+              <span class="btn-view">Abrir Projeto <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+          </div>
+
+          <div class="card" data-url="https://gabrielgomes1701.github.io/paginfo/">
+            <div class="card-image">
+              <img src="https://images.unsplash.com/photo-1456926631375-92c8ce872def?w=500&q=80" alt="Leopardo">
+            </div>
+            <div class="card-info">
+              <h3>Pág Info</h3>
+              <p>Gabriel Gomes</p>
+              <span class="btn-view">Abrir Projeto <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+          </div>
+
+          <div class="card" data-url="https://amariany-cpu.github.io/FLASHCARDS2.0/">
+            <div class="card-image">
+              <img src="https://images.unsplash.com/photo-1535083783855-76ae62b2914e?w=500&q=80" alt="Zebra">
+            </div>
+            <div class="card-info">
+              <h3>Flashcards 2.0</h3>
+              <p>Mariany</p>
+              <span class="btn-view">Abrir Projeto <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+          </div>
+
+        </main>
+
+        <button class="arrow-btn right" id="nextBtn" aria-label="Próximo"><i class="fa-solid fa-chevron-right"></i></button>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <p>Desenvolvido por <strong>Camila Nogas - 2º B C.E.I.A.S</strong></p>
+    </footer>
+
+  </div>
+
+  <div id="viewer-modal" class="viewer-modal hidden">
+    <div class="viewer-bar">
+      <button id="closeViewerBtn" class="btn-close-viewer">
+        <i class="fa-solid fa-arrow-left"></i>
+        <span>Voltar para a Galeria</span>
+      </button>
+      <span id="viewer-title" class="viewer-title">Visualizando Projeto</span>
+    </div>
+    <iframe id="site-frame" src="" frameborder="0"></iframe>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/tsparticles@2.12.0/tsparticles.bundle.min.js"></script>
+  
+  <script>
+    // Configuração de Partículas
+    tsParticles.load("tsparticles", {
+      fpsLimit: 60,
+      interactivity: {
+        events: {
+          onClick: { enable: true, mode: "push" },
+          onHover: { enable: true, mode: "grab" },
+          resize: true,
+        },
+        modes: {
+          grab: { distance: 140, links: { opacity: 0.5 } },
+          push: { quantity: 4 },
+        },
+      },
+      particles: {
+        color: { value: ["#ff2a85", "#00f2fe", "#ffffff"] },
+        links: {
+          color: "#ffffff",
+          distance: 150,
+          enable: true,
+          opacity: 0.2,
+          width: 1,
+        },
+        move: {
+          direction: "none",
+          enable: true,
+          outModes: { default: "bounce" },
+          random: true,
+          speed: 1,
+          straight: false,
+        },
+        number: { density: { enable: true, area: 800 }, value: 80 },
+        opacity: {
+          value: { min: 0.1, max: 0.7 },
+          animation: { enable: true, speed: 1, sync: false }
+        },
+        size: {
+          value: { min: 1, max: 3 },
+          animation: { enable: true, speed: 2, sync: false }
+        },
+      },
+      detectRetina: true,
+    });
+
+    // Fontes Onduladas
+    function createWavyText(selector) {
+      const textContainers = document.querySelectorAll(selector);
+      textContainers.forEach(container => {
+        const words = container.querySelectorAll('.word');
+        words.forEach(word => {
+          const letters = word.textContent.split("");
+          word.textContent = "";
+          letters.forEach((letter, index) => {
+            const span = document.createElement("span");
+            span.textContent = letter;
+            span.className = "letter";
+            span.style.animationDelay = `${index * 0.05}s`;
+            word.appendChild(span);
+          });
+        });
+      });
+    }
+
+    createWavyText('.wavy-text');
+
+    // Lógica do Botão Fotosensível
+    const photosensitiveBtn = document.getElementById('togglePhotosensitiveBtn');
+    photosensitiveBtn.addEventListener('click', () => {
+      document.body.classList.toggle('photosensitive-mode');
+      
+      const isPhotosensitive = document.body.classList.contains('photosensitive-mode');
+      photosensitiveBtn.innerHTML = isPhotosensitive 
+        ? `<i class="fa-solid fa-eye"></i> <span>Modo Normal</span>`
+        : `<i class="fa-solid fa-eye-slash"></i> <span>Modo Fotosensível</span>`;
+    });
+
+    // Navegação Geral
+    const enterBtn = document.getElementById('enterBtn');
+    const backToHomeBtn = document.getElementById('backToHomeBtn');
+    const heroScreen = document.getElementById('hero-screen');
+    const mainContent = document.getElementById('main-content');
+    const carousel = document.getElementById('carousel');
+
+    const cards = document.querySelectorAll('.card');
+    const viewerModal = document.getElementById('viewer-modal');
+    const siteFrame = document.getElementById('site-frame');
+    const closeViewerBtn = document.getElementById('closeViewerBtn');
+    const viewerTitle = document.getElementById('viewer-title');
+
+    enterBtn.addEventListener('click', () => {
+      heroScreen.classList.add('hidden');
+      mainContent.classList.remove('hidden');
+    });
+
+    backToHomeBtn.addEventListener('click', () => {
+      mainContent.classList.add('hidden');
+      heroScreen.classList.remove('hidden');
+    });
+
+    cards.forEach(card => {
+      card.addEventListener('click', () => {
+        const url = card.getAttribute('data-url');
+        const title = card.querySelector('h3').innerText;
+        
+        siteFrame.src = url;
+        viewerTitle.innerText = "Projeto: " + title;
+        viewerModal.classList.remove('hidden');
+      });
+    });
+
+    closeViewerBtn.addEventListener('click', () => {
+      viewerModal.classList.add('hidden');
+      siteFrame.src = "";
+    });
+
+    document.getElementById('prevBtn').addEventListener('click', () => {
+      carousel.scrollBy({ left: -320, behavior: 'smooth' });
+    });
+    document.getElementById('nextBtn').addEventListener('click', () => {
+      carousel.scrollBy({ left: 320, behavior: 'smooth' });
+    });
+  </script>
+</body>
+</html>
